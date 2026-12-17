@@ -1,0 +1,12 @@
+{
+  "name": "mittschema",
+  "version": "0.1.6",
+  "module": "mittschema",
+  "python_path": ".",
+  "entry": "mittschema.main:main",
+  "icon": "mittschema",
+  "description": "Weekly visual schedule with school integration",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
