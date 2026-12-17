@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128"><rect width="128" height="128" rx="16" fill="#2ec27e"/><text x="64" y="80" text-anchor="middle" font-size="64">📅</text></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Visual weekly schedule</title>
+  <defs><linearGradient id="background" x2="0" y2="1"><stop stop-color="#42ba96"/><stop offset="1" stop-color="#167b66"/></linearGradient></defs>
+  <rect x="8" y="12" width="112" height="110" rx="25" fill="#167b66"/>
+  <rect x="8" y="6" width="112" height="110" rx="25" fill="url(#background)"/>
+  <rect x="24" y="27" width="80" height="73" rx="9" fill="#fff"/><path d="M24 47h80" stroke="#c4ece0" stroke-width="5"/><path d="M43 22v13m42-13v13" stroke="#ffe08b" stroke-width="7" stroke-linecap="round"/><rect x="33" y="57" width="16" height="15" rx="3" fill="#74c8ee"/><rect x="56" y="57" width="16" height="15" rx="3" fill="#ffd174"/><rect x="79" y="57" width="16" height="15" rx="3" fill="#f19aa6"/><rect x="33" y="78" width="16" height="14" rx="3" fill="#c2ece0"/><path d="m59 83 5 5 8-10" fill="none" stroke="#239b79" stroke-width="4" stroke-linecap="round"/><rect x="79" y="78" width="16" height="14" rx="3" fill="#c2ece0"/>
+</svg>
